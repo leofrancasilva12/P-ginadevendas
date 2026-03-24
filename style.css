@@ -1,0 +1,480 @@
+/* =====================
+   RESET & BASE
+   ===================== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background: #ffffff;
+  color: #222;
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* =====================
+   TOP BAR
+   ===================== */
+.top-bar {
+  background: #2c2c2c;
+  color: #fff;
+  text-align: center;
+  font-size: 0.72rem;
+  padding: 8px 12px;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+}
+
+/* =====================
+   HEADER / NAV
+   ===================== */
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  border-bottom: 1px solid #e8e8e8;
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.icon-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  color: #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-actions {
+  display: flex;
+  gap: 4px;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.logo-icon {
+  color: #c8a84b;
+  font-size: 1.4rem;
+}
+
+.logo-text {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #111;
+  letter-spacing: -0.5px;
+  line-height: 1.1;
+  font-style: normal;
+}
+
+.logo-text em {
+  font-style: italic;
+  color: #c8a84b;
+}
+
+.logo-text small {
+  display: block;
+  font-size: 0.6rem;
+  letter-spacing: 0.15em;
+  font-weight: 600;
+  color: #555;
+}
+
+/* =====================
+   PRODUCT SECTION
+   ===================== */
+.product-section {
+  padding: 0;
+}
+
+/* Product Image */
+.product-image-wrap {
+  position: relative;
+  background: #f7f7f7;
+  text-align: center;
+}
+
+.product-image {
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.product-image-actions {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.img-action-btn {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #555;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+/* Product Info */
+.product-info {
+  padding: 20px 16px 8px;
+}
+
+.product-title {
+  font-size: 1.35rem;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #111;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+  letter-spacing: -0.3px;
+}
+
+.product-price {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 10px;
+}
+
+.product-shipping {
+  font-size: 0.82rem;
+  color: #444;
+  line-height: 1.5;
+  margin-bottom: 20px;
+  border-top: 1px solid #eee;
+  border-bottom: 1px solid #eee;
+  padding: 10px 0;
+}
+
+/* Quantity */
+.quantity-section {
+  margin-bottom: 18px;
+}
+
+.quantity-label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.quantity-control {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: fit-content;
+  overflow: hidden;
+}
+
+.qty-btn {
+  background: #f2f2f2;
+  border: none;
+  padding: 8px 16px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #333;
+  line-height: 1;
+  transition: background 0.15s;
+}
+
+.qty-btn:hover {
+  background: #e0e0e0;
+}
+
+.qty-input {
+  width: 48px;
+  border: none;
+  border-left: 1px solid #ccc;
+  border-right: 1px solid #ccc;
+  text-align: center;
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 8px 4px;
+  -moz-appearance: textfield;
+  color: #111;
+  background: #fff;
+}
+
+.qty-input::-webkit-outer-spin-button,
+.qty-input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+}
+
+/* CTA Buttons */
+.btn {
+  display: block;
+  width: 100%;
+  padding: 16px 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-align: center;
+  cursor: pointer;
+  line-height: 1.35;
+  margin-bottom: 12px;
+  transition: opacity 0.15s, transform 0.1s;
+}
+
+.btn:active {
+  transform: scale(0.98);
+  opacity: 0.9;
+}
+
+.btn-whatsapp-cta {
+  background: #FF8C00;
+  color: #fff;
+  font-size: 1rem;
+}
+
+.btn-whatsapp-cta span {
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.btn-whatsapp-login {
+  background: #25D366;
+  color: #fff;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-align: left;
+}
+
+.whatsapp-icon {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+}
+
+/* =====================
+   ACCORDION
+   ===================== */
+.accordion {
+  border-top: 1px solid #ddd;
+  margin-top: 8px;
+}
+
+.accordion-header {
+  width: 100%;
+  background: none;
+  border: none;
+  border-bottom: 1px solid #ddd;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: #222;
+  text-align: left;
+}
+
+.accordion-chevron {
+  transition: transform 0.25s ease;
+  flex-shrink: 0;
+}
+
+.accordion-header[aria-expanded="false"] .accordion-chevron {
+  transform: rotate(180deg);
+}
+
+.accordion-content {
+  padding: 20px 16px;
+  overflow: hidden;
+  transition: max-height 0.3s ease, opacity 0.3s ease;
+}
+
+.accordion-content.collapsed {
+  max-height: 0 !important;
+  padding-top: 0;
+  padding-bottom: 0;
+  opacity: 0;
+  overflow: hidden;
+}
+
+.desc-heading {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #111;
+  margin: 20px 0 10px;
+  text-transform: uppercase;
+}
+
+.desc-heading:first-child {
+  margin-top: 0;
+}
+
+.accordion-content p {
+  font-size: 0.87rem;
+  line-height: 1.65;
+  color: #444;
+  margin-bottom: 10px;
+}
+
+.benefits-list {
+  list-style: disc;
+  padding-left: 20px;
+  margin-bottom: 10px;
+}
+
+.benefits-list li {
+  font-size: 0.87rem;
+  line-height: 1.65;
+  color: #444;
+  margin-bottom: 4px;
+}
+
+/* =====================
+   FOOTER
+   ===================== */
+.site-footer {
+  background: #2c2c2c;
+  color: #ccc;
+  padding: 28px 20px 16px;
+}
+
+.footer-col {
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.footer-heading {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #fff;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.footer-link {
+  display: block;
+  font-size: 0.82rem;
+  color: #bbb;
+  margin-bottom: 6px;
+  transition: color 0.15s;
+}
+
+.footer-link:hover {
+  color: #fff;
+}
+
+/* Social Icons */
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+.social-icon {
+  color: #bbb;
+  display: flex;
+  align-items: center;
+  transition: color 0.15s;
+}
+
+.social-icon:hover {
+  color: #fff;
+}
+
+/* Distributor */
+.footer-distributor {
+  font-size: 0.8rem;
+  line-height: 1.7;
+  color: #bbb;
+}
+
+.distributor-name {
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 4px;
+}
+
+.footer-distributor a {
+  color: #bbb;
+}
+
+.footer-distributor a:hover {
+  color: #fff;
+}
+
+/* Payment Methods */
+.payment-methods {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+}
+
+.payment-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  padding: 3px 7px;
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  color: #fff;
+}
+
+.payment-badge.amex      { background: #2E77BC; }
+.payment-badge.diners    { background: #555; border: 1px solid #999; }
+.payment-badge.discover  { background: #F76F20; }
+.payment-badge.elo       { background: #111; border: 1px solid #555; }
+.payment-badge.jcb       { background: #003087; }
+.payment-badge.mastercard { background: #EB001B; }
+.payment-badge.visa      { background: #1A1F71; }
+
+/* Copyright */
+.footer-copyright {
+  text-align: center;
+  font-size: 0.72rem;
+  color: #888;
+  border-top: 1px solid #444;
+  padding-top: 14px;
+  margin-top: 4px;
+}
